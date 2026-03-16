@@ -24,6 +24,7 @@ git remote add origin https://github.com/あなたのユーザー名/git-study.g
 git branch -M main
 
 倉庫originにおける主世界線mainに新しく段ボールが追加された
+（-uは以降のpushはoriginのmainに追加するという紐づけ、同じ場所なら以降はpushだけでOK）
 git push -u origin main
 
 時間を巻き戻す7桁のIDを取得する
