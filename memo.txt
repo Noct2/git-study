@@ -1,0 +1,33 @@
+Git/Github 勉強メモ
+ーー
+
+ステージング：段ボールに荷物をつめる
+git add memo.txt
+
+段ボールにいれていた荷物を戻す
+git restore --staged <ファイル名>
+
+コミット：段ボールをガムテープで占めて、何入れたかメモ。
+git commit -m "first commit"
+
+段ボールも内で荷物がめちゃくちゃになったので荷物を丸ごと捨てる
+git restore <ファイル名>
+
+プッシュ：倉庫に預ける
+git push -u origin main
+
+他：
+倉庫と契約し、originと呼称
+git remote add origin https://github.com/あなたのユーザー名/git-study.git
+
+倉庫originにおいて段ボールは時間を巻き戻ることが可能。荷物が経験する主世界線をmainと呼称
+git branch -M main
+
+倉庫originにおける主世界線mainに新しく段ボールが追加された
+git push -u origin main
+
+時間を巻き戻す7桁のIDを取得する
+git log --oneline
+
+実際に時間を巻き戻す（未保存のものは吹っ飛ばすので注意）
+git reset --hard <7桁のID>
